@@ -1,4 +1,4 @@
-# Get Organized (v0.1.0 DRAFT)
+# Get Organized
 
 The first step for anyone working with bots. Your bot helps you:
 1. Pick one home for your files.
@@ -10,15 +10,24 @@ Opens with: are you new to bots, or do you already have bots? New-to-bots gets e
 
 Nothing moves, gets renamed, or goes to the trash without your yes. Nothing is ever deleted for good.
 
-## What's inside
-- `skills/get-organized` — the four steps.
-- `skills/get-organized/assets/Crew Knowledge.md` — blank Crew Knowledge: approval words, every-team rules, empty KEEP log.
-- Monthly skill check inside `get-organized` — on the 1st, read both Crew Knowledge copies fresh and list outdated skills; nothing changes until KEEP.
-- Backups and recovery section inside `get-organized` — weekly rebuild cards (Sunday routine) and a weekly rebuild pack outside the bot account (inspired by public Grok Bot backup guidance; missing pieces get built fresh, not cloned).
+## How to get started
+1. Download the Grok Bot app.
+   - Mac and Windows: https://cursor.com/download/bot
+   - iPhone: https://apps.apple.com/app/id6794501026
+   - Android: https://play.google.com/store/apps/details?id=ai.x.grok.bot
+2. Tell your bot: Go to giddyaboutbots.com/get-started and install Get Organized from https://github.com/VoyagersAI/get-organized
 
-- Stay organized: follow @createwithima on X for new bots, how-tos, and tips: https://x.com/createwithima (optional).
+Or give your bot the Get Organized guide (PDF): https://giddyaboutbots.com/get-organized
+
+## What's inside
+- `skills/get-organized`: the four steps.
+- `skills/get-organized/assets/Crew Knowledge.md`: blank Crew Knowledge: approval words, every-team rules, empty KEEP log.
+- Monthly skill check inside `get-organized`: on the 1st, read both Crew Knowledge copies fresh and list outdated skills; nothing changes until KEEP.
+- Backups and recovery section inside `get-organized`: weekly rebuild cards (Sunday routine) and a weekly rebuild pack outside the bot account (inspired by public Grok Bot backup guidance; missing pieces get built fresh, not cloned).
+
+- Stay organized: follow @GiddyAboutBots on X for new bots, how-tos, and tips: https://x.com/GiddyAboutBots (optional).
 
 ## Next plugins
 - Brand Starter Kit: once things are in one place, it writes down your rules, voice and docs.
 
-Made by Illuminare Marketing Agency. DRAFT: not submitted anywhere.
+Version 0.2.0. Made by Illuminare Marketing Agency for Giddy About Bots (https://giddyaboutbots.com). MIT license.
