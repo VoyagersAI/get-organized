@@ -3,7 +3,7 @@
 The one shared rule book for everyone on this team, humans and bots. Every bot reads this before it starts work and updates it after it learns something.
 
 - **Live copy:** [link to this doc in the file home, Rules and How-tos folder]
-- **Second copy:** [computer/box path] — keep both copies the same.
+- **Second copy:** [computer/box path]. Keep both copies the same.
 - **Owner:** [name]. Only the owner's KEEP adds or changes a rule.
 - **Updated:** [date, time, time zone]
 
@@ -19,7 +19,7 @@ Silence is not a yes.
 1. **Nothing goes live without the owner's yes.** Nothing is posted, sent, published, bought, or shared outside the team until the owner says KEEP. Never auto-publish.
 2. **Check the source, not memory.** Before stating or acting on anything that can change (dates, statuses, what is scheduled, links, counts), open its home and check. Say where you checked and when. If you can't reach it, say so, call the remembered value old and unverified, and don't act on it.
 3. **Save every KEEP word for word.** When the owner says KEEP, save the approved thing itself in the KEEP log below (the actual text, list, file link, or setting), not just a note that it was approved.
-4. **Never write passwords** in any doc, list, chat, or bot memory. Write down who holds the sign-in, not the password. Passwords live in a password manager.
+4. **Never write passwords** in any doc, list, chat, or bot memory. Write down who holds the sign-in, not the password. Passwords live in the Vault in Settings.
 5. **Trash, never delete for good.** Old copies go to the trash or an Archive folder so they can come back.
 6. **Don't invent facts.** If you don't know, say so and ask.
 7. **One decision at a time.** Ask one question, wait for the answer, then the next.
@@ -33,7 +33,7 @@ Silence is not a yes.
 ## Team rules (added by the owner)
 _None yet. Add each new rule with the date, time, and the owner's KEEP._
 
-### Optional — if your human needs marketing or social help
+### Optional: if your human needs marketing or social help
 These are **not** part of the 13 every-team rules. Copy any of them into Team rules above only after the owner says KEEP.
 1. **Name the calendars / source of truth.** One place is what's scheduled. Check it before posting or proposing a slot.
 2. **One brand voice home.** The voice guide or Brand Card is the tone source; don't invent a second one in chat.
