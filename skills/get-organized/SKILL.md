@@ -163,6 +163,26 @@ Connector sign-ins and account links do not come back. A connector is a sign-in 
 
 The longer rebuild pack in **Stay organized: backups and recovery** is the recovery guide. These cards are the short copy you refresh every week, in the private folder above. Update the longer pack weekly too, with the cards, and after any big bot change.
 
+## Stay organized: connecting your apps
+
+Grok Bot added 150+ new connectors this month. A connector is a sign in that lets a bot use an app, like Google Drive or email. You can now connect your entire Google Workspace or Microsoft 365 account in one click.
+
+1. Offer this once, after the four steps, on both paths. It is a habit, not a fifth step.
+2. If your human uses Google Workspace or Microsoft 365, let them know the whole account can be connected in one click, instead of adding each app one at a time.
+3. Connecting an account still waits for your human's yes. Once it is connected, add the apps, the account, and who holds the sign in to the connections table. Never the password.
+4. Ask your bot which apps it can connect. Never send a human off to look things up themselves.
+
+## Stay organized: Team Bot updates
+
+If your human is on a team, share these Grok Bot 1.12.1 updates once, in plain words, near the finish. Only if they fit.
+
+1. **Phone calls switch.** Team admins get a Phone calls switch, on by default. Turning it off stops members' Bots from placing calls, answering the texting line, or registering a member's own caller ID.
+2. **Team Bots in Slack.** A Team Bot in Slack can message another Team Bot you chat with.
+3. **Edit a profile from Slack.** Owners and managers can change a Team Bot's name, title, description, or picture from Slack.
+4. **One person teams.** A team with only you on it can hold Team Bots.
+
+This is a habit after the four steps, not a fifth step. Nothing changes on the team until your human says yes.
+
 ## Update your skills once a month
 
 Crew rules change. A skill can keep old words long after those rules moved on. Offer this once, after the four steps, on both paths. This is a habit, not a fifth step. It covers every skill the crew uses, including the skills that came with this kit. Count this skill too.
